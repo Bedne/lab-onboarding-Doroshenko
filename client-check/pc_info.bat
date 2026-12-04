@@ -35,14 +35,7 @@ call :log_empty
 REM --- 1. Операционная система ---
 call :log "[Операционная система]"
 set "OS_INFO="
-for /f "usebackq delims=" %%o in (`powershell -NoProfile -Command "$os = Get-CimInstance Win32_OperatingSystem; if ($os) { \"$($os.Caption) (Версия $($os.Version))\" }"`) do set "OS_INFO=%%o"
-if not defined OS_INFO (
-    for /f "tokens=1,* delims==" %%a in ('wmic os get Caption,Version /value 2^>nul') do (
-        if /i "%%a"=="Caption" set "OS_CAP=%%b"
-        if /i "%%a"=="Version" set "OS_VER=%%b"
-    )
-    if defined OS_CAP set "OS_INFO=!OS_CAP! (Версия !OS_VER!)"
-)
+for /f "usebackq delims=" %%o in (`powershell -NoProfile -Command "(Get-CimInstance Win32_OperatingSystem).Caption + ' | ' + (Get-CimInstance Win32_OperatingSystem).Version"`) do set "OS_INFO=%%o"
 if defined OS_INFO (
     call :log "Система: !OS_INFO!"
 ) else (
