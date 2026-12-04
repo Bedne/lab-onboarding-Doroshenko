@@ -1,0 +1,349 @@
+====================================================
+      ДИАГНОСТИКА И АУДИТ КОМПЬЮТЕРА
+====================================================
+Дата и время формирования: 2026-12-04 21:54:55
+====================================================
+      ДИАГНОСТИКА И АУДИТ КОМПЬЮТЕРА
+====================================================
+Дата и время формирования: 2026-12-04 21:54:55
+
+[Операционная система]
+Система: Майкрософт Windows 11 Pro | 10.0.22631
+
+[Процессор]
+Процессор: Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz
+
+[Оперативная память]
+Всего памяти: 15,9 ГБ
+Свободно памяти: 9,3 ГБ
+
+[Диск C]
+Размер диска C: не удалось получить данные.
+Свободно на диске C: не удалось получить данные.
+
+[Установленные программы]
+Найдено уникальных записей в реестре (x64 и x86): 302
+  - ﻿360 Total Security
+  - 7-Zip 24.08 (x64)
+  - Alice - Madness Returns
+  - Alice Madness Returns
+  - Application Verifier x64 External Package (DesktopEditions)
+  - Application Verifier x64 External Package (OnecoreUAP)
+  - Assasins Creed
+  - Canon LBP2900
+  - CPUID CPU-Z MSI 2.09
+  - DDNet
+  - Definition Update for Microsoft Office 2013 (KB3115404) 64-Bit Edition
+  - DiagnosticsHub_CollectionService
+  - Download Studio
+  - Dynamic Application Loader Host Interface Service
+  - EA app
+  - Fran Bow
+  - Genshin Impact
+  - GitHub Copilot CLI
+  - Google Chrome
+  - Happ - Proxy Utility 4.8.3(640)
+  - Hiddify, РІРµСЂСЃРёСЏ 1.5.2+10502
+  - HoYoPlay
+  - icecap_collection_neutral
+  - icecap_collection_x64
+  - Infatica P2B Network
+  - Intel(R) Chipset Device Software
+  - Intel(R) Icls
+  - Intel(R) LMS
+  - Intel(R) Management Engine Components
+  - Intel(R) Management Engine Driver
+  - IntelliTraceProfilerProxy
+  - Java 8 Update 401 (64-bit)
+  - Java Auto Updater
+  - Kits Configuration Installer
+  - K-Lite Codec Pack 18.5.5 Standard
+  - Little Misfortune
+  - MantaRay
+  - Metel Horror Escape
+  - Microsoft .NET Framework 4.6.2 Targeting Pack
+  - Microsoft .NET Framework 4.7.2 Targeting Pack
+  - Microsoft .NET Framework 4.8 SDK
+  - Microsoft .NET Framework 4.8 Targeting Pack
+  - Microsoft Access MUI (Russian) 2013
+  - Microsoft DCF MUI (Russian) 2013
+  - Microsoft DirectX End-User Runtime
+  - Microsoft DirectX Managed Assemblies
+  - Microsoft Edge
+  - Microsoft Excel MUI (Russian) 2013
+  - Microsoft Groove MUI (Russian) 2013
+  - Microsoft InfoPath MUI (Russian) 2013
+  - Microsoft Lync MUI (Russian) 2013
+  - Microsoft Office 32-bit Components 2013
+  - Microsoft Office Korrekturhilfen 2013 - Deutsch
+  - Microsoft Office OSM MUI (Russian) 2013
+  - Microsoft Office OSM UX MUI (Russian) 2013
+  - Microsoft Office Professional Plus 2013
+  - Microsoft Office Proofing (Russian) 2013
+  - Microsoft Office Proofing Tools 2013 - English
+  - Microsoft Office Shared 32-bit MUI (Russian) 2013
+  - Microsoft Office Shared MUI (Russian) 2013
+  - Microsoft Office РїСЂРѕС„РµСЃСЃРёРѕРЅР°Р»СЊРЅС‹Р№ РїР»СЋСЃ 2013
+  - Microsoft OneNote MUI (Russian) 2013
+  - Microsoft Outlook MUI (Russian) 2013
+  - Microsoft PowerPoint MUI (Russian) 2013
+  - Microsoft Publisher MUI (Russian) 2013
+  - Microsoft Update Health Tools
+  - Microsoft Visual Basic/C++ Runtime (x86)
+  - Microsoft Visual C++ 2005 Redistributable
+  - Microsoft Visual C++ 2005 Redistributable (x64)
+  - Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.17
+  - Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.7523
+  - Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729
+  - Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.7523
+  - Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219
+  - Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219
+  - Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030
+  - Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
+  - Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61135
+  - Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61135
+  - Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61135
+  - Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61135
+  - Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501
+  - Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501
+  - Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40664
+  - Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40664
+  - Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40664
+  - Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40664
+  - Microsoft Visual C++ 2022 X64 Additional Runtime - 14.52.37029
+  - Microsoft Visual C++ 2022 X64 Debug Runtime - 14.52.37029
+  - Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.52.37029
+  - Microsoft Visual C++ 2022 X86 Additional Runtime - 14.52.37029
+  - Microsoft Visual C++ 2022 X86 Debug Runtime - 14.52.37029
+  - Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.52.37029
+  - Microsoft Visual C++ v14 Redistributable (x64) - 14.52.37029
+  - Microsoft Visual C++ v14 Redistributable (x86) - 14.52.37029
+  - Microsoft Visual Studio 2010 Tools for Office Runtime (x64)
+  - Microsoft Visual Studio 2010 Tools for Office Runtime (x64) Language Pack - RUS
+  - Microsoft Visual Studio Installer
+  - Microsoft Visual Studio Setup Configuration
+  - Microsoft Visual Studio Setup WMI Provider
+  - Microsoft Word MUI (Russian) 2013
+  - MSI Center SDK
+  - MSI Development Tools
+  - NVIDIA Install Application
+  - NVIDIA PhysX
+  - NVIDIA Р“СЂР°С„РёС‡РµСЃРєРёР№ РґСЂР°Р№РІРµСЂ 456.71
+  - OpenVPN Connect
+  - Portal 2
+  - PostgreSQL 18
+  - PyCharm Community Edition 2024.2.4
+  - Python 3.13.2 Core Interpreter (64-bit)
+  - Python 3.13.2 Development Libraries (64-bit)
+  - Python 3.13.2 Documentation (64-bit)
+  - Python 3.13.2 Executables (64-bit)
+  - Python 3.13.2 pip Bootstrap (64-bit)
+  - Python 3.13.2 Standard Library (64-bit)
+  - Python 3.13.2 Tcl/Tk Support (64-bit)
+  - Python 3.13.2 Test Suite (64-bit)
+  - Python Launcher
+  - Radmin VPN 2.1.2
+  - Realtek Audio Driver
+  - Realtek Ethernet Controller Driver
+  - Rockstar Games Launcher
+  - Romance Club
+  - Russian Fishing 4
+  - S.T.A.L.K.E.R РўРµРЅСЊ Р§РµСЂРЅРѕР±С‹Р»СЊСЏ
+  - S.T.A.L.K.E.R. РўРµРЅСЊ Р§РµСЂРЅРѕР±С‹Р»СЏ / by SlaY3RRR_
+  - Sally Face
+  - SDK ARM64 Additions
+  - SDK ARM64 Redistributables
+  - Security Update for Microsoft Access 2013 (KB4484527) 64-Bit Edition
+  - Security Update for Microsoft Excel 2013 (KB5002488) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB2910941) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB3039798) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB3162051) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB3172514) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB3178643) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB3191875) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB3213564) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB4011580) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB4022188) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB4022189) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB4462142) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB4462205) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB4464506) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB4484108) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB5001952) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB5002069) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB5002198) 64-Bit Edition
+  - Security Update for Microsoft Office 2013 (KB5002477) 64-Bit Edition
+  - Security Update for Microsoft OneNote 2013 (KB4022167) 64-Bit Edition
+  - Security Update for Microsoft PowerPoint 2013 (KB5002399) 64-Bit Edition
+  - Security Update for Microsoft Project 2013 (KB4484489) 64-Bit Edition
+  - Security Update for Microsoft Publisher 2013 (KB5002391) 64-Bit Edition
+  - Security Update for Microsoft Word 2013 (KB5002483) 64-Bit Edition
+  - Security Update for Skype for Business 2015 (KB3191937) 64-Bit Edition
+  - Steam
+  - Super Bunny Man
+  - The Sims 3
+  - The Sims 3 The Complete Collection v.1.67.2.024017
+  - The Simsв„ў 4
+  - The Witcher 2: Assassins of Kings Enhanced Edition
+  - TLauncher
+  - Universal CRT Extension SDK
+  - Universal CRT Headers Libraries and Sources
+  - Universal CRT Redistributable
+  - Universal CRT Tools x64
+  - Universal CRT Tools x86
+  - Universal General MIDI DLS Extension SDK
+  - Update for Microsoft InfoPath 2013 (KB3114946) 64-Bit Edition
+  - Update for Microsoft InfoPath 2013 (KB4022181) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB2760344) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB2760371) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB2883095) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB2889863) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB2899522) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3023049) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3023052) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3039701) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3039720) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3039756) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3039766) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3039778) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3054856) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3085565) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3085587) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3101503) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3114488) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3114499) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3127916) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3172533) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3172545) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3178640) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3191872) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB3213536) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB4011155) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB4011677) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB4018378) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB4022212) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB5001937) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB5002151) 64-Bit Edition
+  - Update for Microsoft Office 2013 (KB5002274) 64-Bit Edition
+  - Update for Microsoft OneDrive for Business (KB4022226) 64-Bit Edition
+  - Update for Microsoft Outlook 2013 (KB5002514) 64-Bit Edition
+  - Update for Microsoft Outlook Social Connector 2013 (KB3054854) 64-Bit Edition
+  - Update for Microsoft Visio Viewer 2013 (KB2817301) 64-Bit Edition
+  - Update for Microsoft Word 2013 (KB3162081) 64-Bit Edition
+  - Update for Skype for Business 2015 (KB4484289) 64-Bit Edition
+  - vcpp_crt.redist.clickonce
+  - Visual Studio Community 2026
+  - VS Script Debugging Common
+  - vs_codecoveragemsi
+  - vs_communitymsires
+  - vs_communitysharedmsi
+  - vs_communityx64msi
+  - vs_CoreEditorFonts
+  - vs_devenvsharedmsi
+  - vs_devenx64vmsi
+  - vs_filehandler_amd64
+  - vs_filehandler_x86
+  - vs_FileTracker_Singleton
+  - vs_githubprotocolhandlermsi
+  - vs_Graphics_Singletonx64
+  - vs_Graphics_Singletonx86
+  - vs_minshellinteropsharedmsi
+  - vs_minshellinteropx64msi
+  - vs_minshellmsires
+  - vs_minshellsharedmsi
+  - vs_minshellx64msi
+  - vs_tipsmsi
+  - vs_vswebprotocolselectormsi
+  - vs_vswebprotocolselectormsires
+  - WebkitSupport
+  - WinAppDeploy
+  - Windows App Certification Kit Native Components
+  - Windows App Certification Kit SupportedApiList x86
+  - Windows App Certification Kit x64
+  - Windows App Certification Kit x64 (OnecoreUAP)
+  - Windows Desktop Extension SDK
+  - Windows Desktop Extension SDK Contracts
+  - Windows IoT Extension SDK
+  - Windows IoT Extension SDK Contracts
+  - Windows Mobile Extension SDK
+  - Windows Mobile Extension SDK Contracts
+  - Windows SDK
+  - Windows SDK AddOn
+  - Windows SDK ARM64 Desktop Tools
+  - Windows SDK Desktop Headers arm64
+  - Windows SDK Desktop Headers x64
+  - Windows SDK Desktop Headers x86
+  - Windows SDK Desktop Libs arm64
+  - Windows SDK Desktop Libs x64
+  - Windows SDK Desktop Libs x86
+  - Windows SDK Desktop Tools arm64
+  - Windows SDK Desktop Tools x64
+  - Windows SDK Desktop Tools x86
+  - Windows SDK DirectX x64 Remote
+  - Windows SDK DirectX x86 Remote
+  - Windows SDK EULA
+  - Windows SDK Facade Windows WinMD Versioned
+  - Windows SDK for Windows Store Apps
+  - Windows SDK for Windows Store Apps Contracts
+  - Windows SDK for Windows Store Apps DirectX x86 Remote
+  - Windows SDK for Windows Store Apps Headers
+  - Windows SDK for Windows Store Apps Headers OnecoreUap
+  - Windows SDK for Windows Store Apps Libs
+  - Windows SDK for Windows Store Apps Metadata
+  - Windows SDK for Windows Store Apps Tools
+  - Windows SDK for Windows Store Managed Apps Libs
+  - Windows SDK Modern Non-Versioned Developer Tools
+  - Windows SDK Modern Versioned Developer Tools
+  - Windows SDK OnecoreUap Headers arm64
+  - Windows SDK OnecoreUap Headers x64
+  - Windows SDK OnecoreUap Headers x86
+  - Windows SDK Redistributables
+  - Windows SDK Signing Tools
+  - Windows Software Development Kit - Windows 10.0.26100.9457
+  - Windows Team Extension SDK
+  - Windows Team Extension SDK Contracts
+  - WinRT Intellisense Desktop - en-us
+  - WinRT Intellisense Desktop - Other Languages
+  - WinRT Intellisense IoT - en-us
+  - WinRT Intellisense IoT - Other Languages
+  - WinRT Intellisense Mobile - en-us
+  - WinRT Intellisense PPI - en-us
+  - WinRT Intellisense PPI - Other Languages
+  - WinRT Intellisense UAP - en-us
+  - WinRT Intellisense UAP - Other Languages
+  - WPT Redistributables
+  - WPTx64 (DesktopEditions)
+  - WPTx64 (OnecoreUAP)
+  - Yandex (All Users)
+  - ZeroTier One
+  - Р¦РµР»РµРІРѕР№ РїР°РєРµС‚ Microsoft .NET Framework 4.6.2 (Р СѓСЃСЃРєРёР№)
+  - РЇР·С‹РєРѕРІРѕР№ РїР°РєРµС‚ Microsoft Visual Studio 2010 Tools РґР»СЏ СЃСЂРµРґС‹ РІС‹РїРѕР»РЅРµРЅРёСЏ Office (x64) - RUS
+  - РќР°РєРѕРїРёС‚РµР»СЊРЅС‹Р№ РїР°РєРµС‚ РѕР±РЅРѕРІР»РµРЅРёСЏ Microsoft .NET Framework Intellisense РґР»СЏ Visual Studio (Р СѓСЃСЃРєРёР№)
+  - Р—Р°СЃРѕР±Рё РїРµСЂРµРІС–СЂРєРё РїСЂР°РІРѕРїРёСЃСѓ Microsoft Office 2013 вЂ“ СѓРєСЂР°С—РЅСЃСЊРєР° РјРѕРІР°
+  - РЎСЂРµРґР° РІС‹РїРѕР»РЅРµРЅРёСЏ Microsoft Edge WebView2 Runtime
+  - РЎСЂРµРґСЃС‚РІР° РїСЂРѕРІРµСЂРєРё РїСЂР°РІРѕРїРёСЃР°РЅРёСЏ Microsoft Office 2013 вЂ” СЂСѓСЃСЃРєРёР№
+  - РџР°РєРµС‚ SDK РґР»СЏ Microsoft .NET Framework 4.8 (Р СѓСЃСЃРєРёР№)
+  - РџР°РєРµС‚ РЅР°С†РµР»РёРІР°РЅРёСЏ Microsoft .NET Framework 4.7.2 (Р СѓСЃСЃРєРёР№)
+  - РџР°РєРµС‚ РЅР°С†РµР»РёРІР°РЅРёСЏ Microsoft .NET Framework 4.8 (Р СѓСЃСЃРєРёР№)
+
+[Рекомендации: базовое офисное ПО]
+Обоснование набора: для стандартного рабочего места важны текстовый/офисный пакет, браузер, просмотр PDF, архиватор и антивирус.
+
+[OK] Офисный пакет / текстовый редактор: найдено (Definition Update for Microsoft Office 2013 (KB3115404) 64-Bit Edition, Microsoft Office 32-bit Components 2013, Microsoft Office Korrekturhilfen 2013 - Deutsch, Microsoft Office OSM MUI (Russian) 2013, Microsoft Office OSM UX MUI (Russian) 2013, Microsoft Office Professional Plus 2013, Microsoft Office Proofing (Russian) 2013, Microsoft Office Proofing Tools 2013 - English, Microsoft Office Shared 32-bit MUI (Russian) 2013, Microsoft Office Shared MUI (Russian) 2013, Microsoft Office РїСЂРѕС„РµСЃСЃРёРѕРЅР°Р»СЊРЅС‹Р№ РїР»СЋСЃ 2013, Microsoft Visual Studio 2010 Tools for Office Runtime (x64), Microsoft Visual Studio 2010 Tools for Office Runtime (x64) Language Pack - RUS, Security Update for Microsoft Office 2013 (KB2910941) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB3039798) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB3162051) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB3172514) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB3178643) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB3191875) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB3213564) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB4011580) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB4022188) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB4022189) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB4462142) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB4462205) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB4464506) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB4484108) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB5001952) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB5002069) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB5002198) 64-Bit Edition, Security Update for Microsoft Office 2013 (KB5002477) 64-Bit Edition, Update for Microsoft Office 2013 (KB2760344) 64-Bit Edition, Update for Microsoft Office 2013 (KB2760371) 64-Bit Edition, Update for Microsoft Office 2013 (KB2883095) 64-Bit Edition, Update for Microsoft Office 2013 (KB2889863) 64-Bit Edition, Update for Microsoft Office 2013 (KB2899522) 64-Bit Edition, Update for Microsoft Office 2013 (KB3023049) 64-Bit Edition, Update for Microsoft Office 2013 (KB3023052) 64-Bit Edition, Update for Microsoft Office 2013 (KB3039701) 64-Bit Edition, Update for Microsoft Office 2013 (KB3039720) 64-Bit Edition, Update for Microsoft Office 2013 (KB3039756) 64-Bit Edition, Update for Microsoft Office 2013 (KB3039766) 64-Bit Edition, Update for Microsoft Office 2013 (KB3039778) 64-Bit Edition, Update for Microsoft Office 2013 (KB3054856) 64-Bit Edition, Update for Microsoft Office 2013 (KB3085565) 64-Bit Edition, Update for Microsoft Office 2013 (KB3085587) 64-Bit Edition, Update for Microsoft Office 2013 (KB3101503) 64-Bit Edition, Update for Microsoft Office 2013 (KB3114488) 64-Bit Edition, Update for Microsoft Office 2013 (KB3114499) 64-Bit Edition, Update for Microsoft Office 2013 (KB3127916) 64-Bit Edition, Update for Microsoft Office 2013 (KB3172533) 64-Bit Edition, Update for Microsoft Office 2013 (KB3172545) 64-Bit Edition, Update for Microsoft Office 2013 (KB3178640) 64-Bit Edition, Update for Microsoft Office 2013 (KB3191872) 64-Bit Edition, Update for Microsoft Office 2013 (KB3213536) 64-Bit Edition, Update for Microsoft Office 2013 (KB4011155) 64-Bit Edition, Update for Microsoft Office 2013 (KB4011677) 64-Bit Edition, Update for Microsoft Office 2013 (KB4018378) 64-Bit Edition, Update for Microsoft Office 2013 (KB4022212) 64-Bit Edition, Update for Microsoft Office 2013 (KB5001937) 64-Bit Edition, Update for Microsoft Office 2013 (KB5002151) 64-Bit Edition, Update for Microsoft Office 2013 (KB5002274) 64-Bit Edition, РЇР·С‹РєРѕРІРѕР№ РїР°РєРµС‚ Microsoft Visual Studio 2010 Tools РґР»СЏ СЃСЂРµРґС‹ РІС‹РїРѕР»РЅРµРЅРёСЏ Office (x64) - RUS, Р—Р°СЃРѕР±Рё РїРµСЂРµРІС–СЂРєРё РїСЂР°РІРѕРїРёСЃСѓ Microsoft Office 2013 вЂ“ СѓРєСЂР°С—РЅСЃСЊРєР° РјРѕРІР°, РЎСЂРµРґСЃС‚РІР° РїСЂРѕРІРµСЂРєРё РїСЂР°РІРѕРїРёСЃР°РЅРёСЏ Microsoft Office 2013 вЂ” СЂСѓСЃСЃРєРёР№).
+[OK] Браузер: найдено (Google Chrome, Microsoft Edge, РЎСЂРµРґР° РІС‹РїРѕР»РЅРµРЅРёСЏ Microsoft Edge WebView2 Runtime).
+[РЕКОМЕНДАЦИЯ] Программа для чтения PDF: Не обнаружена программа для чтения PDF. Для просмотра документов рекомендуется установить SumatraPDF, Foxit PDF Reader или Adobe Acrobat Reader.
+[OK] Архиватор: найдено (7-Zip 24.08 (x64)).
+[РЕКОМЕНДАЦИЯ] Антивирусная защита: Не обнаружен антивирус или средство защиты. Проверьте состояние Windows Defender либо установите согласованное антивирусное решение (например, Kaspersky, ESET или Dr.Web).
+
+[Рекомендации: ПО, не относящееся к базовым офисным задачам]
+Важно: вывод носит рекомендательный характер и не является командой на удаление. Часть программ могла быть установлена по согласованию или для спецзадач — решение принимает администратор.
+
+[ПРОВЕРИТЬ] Игровое ПО и игровые платформы: не относится к базовым офисным задачам и подлежит проверке -> Steam; Rockstar Games Launcher
+[ОК] Торрент-клиенты и файлообменные программы: совпадений не обнаружено.
+[ПРОВЕРИТЬ] Мессенджеры и приложения для общения: не относится к базовым офисным задачам и подлежит проверке -> Security Update for Skype for Business 2015 (KB3191937) 64-Bit Edition; Update for Skype for Business 2015 (KB4484289) 64-Bit Edition
+[ПРОВЕРИТЬ] Инструменты для развлечений и оформления: не относится к базовым офисным задачам и подлежит проверке -> Intel(R) Management Engine Components; Intel(R) Management Engine Driver
+
+[Итог проверки]
+Проверено категорий базового ПО: 5
+Выдано рекомендаций: 5
+Файл отчёта сохранён: D:\Download\pc_report.txt
